@@ -1,0 +1,4 @@
+Student Name: Huraira
+Marks: [56.0, 78.0, 90.0]
+Average: 74.67
+Grade: B
