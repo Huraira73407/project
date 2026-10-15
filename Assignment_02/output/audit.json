@@ -1,0 +1,30 @@
+{
+    "row_count": 100,
+    "column_count": 4,
+    "missing_counts": {
+        "patient_id": 0,
+        "age": 6,
+        "heart_rate": 7,
+        "department": 0
+    },
+    "exact_duplicate_count": 1,
+    "repeated_id_count": 0,
+    "invalid_value_counts": {
+        "age": 4,
+        "heart_rate": 2
+    },
+    "nonnumeric_counts": {
+        "age": 1,
+        "heart_rate": 1
+    },
+    "department_labels": [
+        "General Medicine",
+        "Gen Med",
+        "Cardiology",
+        "Neurology",
+        " General-Med ",
+        "General Med",
+        "Orthopedics",
+        "Cardio"
+    ]
+}

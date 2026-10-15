@@ -1,0 +1,101 @@
+patient_id,age,heart_rate,department
+P1001,45,78,General Medicine
+P1002,,88,Gen Med
+P1003,67,missing,Cardiology
+P1003,67,missing,Cardiology
+P1004,130,86,Neurology
+P1005,34,70, General-Med 
+P1006,72,60,General Med
+P1007,-5,55,Orthopedics
+P1008,54,89,Cardio
+P1009,,,Cardiology
+P1010,,,Neurology
+P1011,,,Orthopedics
+P1012,,,General Medicine
+P1013,,,Cardiology
+P1014,130,10,Neurology
+P1015,-1,250,Orthopedics
+P1016,unknown,not available,General Medicine
+P1017,30,70,Cardiology
+P1018,30,70,Neurology
+P1019,30,70,Orthopedics
+P1020,30,70,General Medicine
+P1021,30,70,Cardiology
+P1022,30,70,Neurology
+P1023,30,70,Orthopedics
+P1024,30,70,General Medicine
+P1025,30,70,Cardiology
+P1026,30,70,Neurology
+P1027,30,70,Orthopedics
+P1028,30,70,General Medicine
+P1029,30,70,Cardiology
+P1030,30,70,Neurology
+P1031,30,70,Orthopedics
+P1032,30,70,General Medicine
+P1033,30,70,Cardiology
+P1034,30,70,Neurology
+P1035,30,70,Orthopedics
+P1036,30,70,General Medicine
+P1037,30,70,Cardiology
+P1038,30,70,Neurology
+P1039,30,70,Orthopedics
+P1040,30,70,General Medicine
+P1041,30,70,Cardiology
+P1042,30,70,Neurology
+P1043,30,70,Orthopedics
+P1044,30,70,General Medicine
+P1045,30,70,Cardiology
+P1046,30,70,Neurology
+P1047,30,70,Orthopedics
+P1048,30,70,General Medicine
+P1049,30,70,Cardiology
+P1050,30,70,Neurology
+P1051,30,70,Orthopedics
+P1052,30,70,General Medicine
+P1053,30,70,Cardiology
+P1054,30,70,Neurology
+P1055,30,70,Orthopedics
+P1056,30,70,General Medicine
+P1057,30,80.5,Cardiology
+P1058,52,80.5,Neurology
+P1059,52,90,Orthopedics
+P1060,70,90,General Medicine
+P1061,70,90,Cardiology
+P1062,70,90,Neurology
+P1063,70,90,Orthopedics
+P1064,70,90,General Medicine
+P1065,70,90,Cardiology
+P1066,70,90,Neurology
+P1067,70,90,Orthopedics
+P1068,70,90,General Medicine
+P1069,70,90,Cardiology
+P1070,70,90,Neurology
+P1071,70,90,Orthopedics
+P1072,70,90,General Medicine
+P1073,70,90,Cardiology
+P1074,70,90,Neurology
+P1075,70,90,Orthopedics
+P1076,70,90,General Medicine
+P1077,70,90,Cardiology
+P1078,70,90,Neurology
+P1079,70,90,Orthopedics
+P1080,70,90,General Medicine
+P1081,70,90,Cardiology
+P1082,70,90,Neurology
+P1083,70,90,Orthopedics
+P1084,70,90,General Medicine
+P1085,70,90,Cardiology
+P1086,70,90,Neurology
+P1087,70,90,Orthopedics
+P1088,70,90,General Medicine
+P1089,70,90,Cardiology
+P1090,70,90,Neurology
+P1091,70,90,Orthopedics
+P1092,70,90,General Medicine
+P1093,70,90,Cardiology
+P1094,70,90,Neurology
+P1095,70,90,Orthopedics
+P1096,70,90,General Medicine
+P1097,70,90,Cardiology
+P1098,70,90,Neurology
+P1099,70,90,Orthopedics

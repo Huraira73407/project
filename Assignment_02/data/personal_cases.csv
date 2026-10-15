@@ -1,0 +1,7 @@
+patient_id,age,heart_rate,department
+C001,0,60,Gen Med
+C002,20,70,General Medicine
+C003,40,missing,Cardio
+C004,130,90,Neurology
+C005,60,80,Orthopedics
+C006,80,not-known,General-Med
